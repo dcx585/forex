@@ -1,0 +1,18 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- two gold coins -->
+    <path android:fillColor="#F2C14E"
+        android:pathData="M42,25 a19,19 0 1,0 0.001,0 Z"/>
+    <path android:fillColor="#F2C14E"
+        android:pathData="M66,45 a19,19 0 1,0 0.001,0 Z"/>
+    <path android:strokeColor="#00492A" android:strokeWidth="1.6"
+        android:fillColor="#00000000"
+        android:pathData="M42,28.5 a15.5,15.5 0 1,0 0.001,0 Z"/>
+    <path android:strokeColor="#00492A" android:strokeWidth="1.6"
+        android:fillColor="#00000000"
+        android:pathData="M66,48.5 a15.5,15.5 0 1,0 0.001,0 Z"/>
+    <!-- double-headed exchange arrow -->
+    <path android:fillColor="#00492A" android:strokeColor="#F2C14E" android:strokeWidth="1.6"
+        android:pathData="M27,54 L40,43 L40,49.5 L68,49.5 L68,43 L81,54 L68,65 L68,58.5 L40,58.5 L40,65 Z"/>
+</vector>
